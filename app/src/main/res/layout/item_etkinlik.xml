@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="4dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/textViewEventItemTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_toStartOf="@+id/imageButtonDeleteEvent"
+            android:text="Etkinlik Başlığı"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="?android:attr/textColorPrimary"
+            android:layout_marginEnd="8dp"/>
+
+        <ImageButton
+            android:id="@+id/imageButtonDeleteEvent"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:minWidth="48dp"
+            android:minHeight="48dp"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentTop="true"
+            android:src="@android:drawable/ic_menu_delete"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Etkinliği Sil"
+            android:padding="8dp"/>
+
+        <TextView
+            android:id="@+id/textViewEventItemDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/textViewEventItemTitle"
+            android:layout_marginTop="4dp"
+            android:text="Tarih: GG/AA/YYYY"
+            android:textSize="14sp"
+            android:textColor="?android:attr/textColorSecondary" />
+
+        <TextView
+            android:id="@+id/textViewEventItemTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/textViewEventItemDate"
+            android:layout_marginTop="4dp"
+            android:text="Saat: SS:DD"
+            android:textSize="14sp"
+            android:textColor="?android:attr/textColorSecondary" />
+
+        <TextView
+            android:id="@+id/textViewEventItemDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/textViewEventItemTime"
+            android:layout_marginTop="8dp"
+            android:text="Etkinlik açıklaması buraya gelecek..."
+            android:textSize="14sp"
+            android:visibility="gone"
+            android:textColor="?android:attr/textColorSecondary" />
+
+        <TextView
+            android:id="@+id/textViewProgressPercentage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/textViewEventItemDescription" android:layout_alignParentEnd="true"
+            android:layout_marginTop="8dp"
+            android:text="0%"
+            android:textSize="14sp" />
+
+        <SeekBar
+            android:id="@+id/seekBarEventProgress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/textViewEventItemDescription" android:layout_toStartOf="@id/textViewProgressPercentage"
+            android:layout_alignBottom="@id/textViewProgressPercentage" android:layout_marginTop="8dp"
+            android:layout_marginEnd="8dp"
+            android:max="100"
+            android:progress="0" />
+
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

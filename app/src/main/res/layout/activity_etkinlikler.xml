@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".EtkinliklerActivity">
+
+    <ImageView
+        android:id="@+id/etkinlikler_activity_background_image"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/fotograf11" android:scaleType="centerCrop"
+        android:contentDescription="@null" />
+
+    <RelativeLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:background="#3F51B5" android:padding="16dp">
+        <TextView
+            android:id="@+id/date_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="01/01/2025"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:layout_alignParentStart="true"
+            android:layout_marginTop="2dp"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp" />
+        <TextView
+            android:id="@+id/time_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="00:00:00"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:layout_below="@id/date_text"
+            android:layout_alignParentStart="true"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginEnd="16dp"/>
+        <TextView
+            android:id="@+id/app_name_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Uygulama Adı" android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:layout_centerInParent="true"
+            android:layout_alignParentTop="true"
+            android:layout_marginTop="16dp"/>
+        <ImageView
+            android:id="@+id/profile_image"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:clickable="true"
+            android:focusable="true" android:src="@drawable/baseline_account_circle_24"
+            android:contentDescription="Profil Resmi" />
+    </RelativeLayout>
+
+    <LinearLayout
+        android:id="@+id/date_filter_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_below="@id/header"
+        android:padding="12dp"
+        android:gravity="center_vertical"
+        android:background="?android:attr/windowBackground"> <TextView
+        android:id="@+id/textViewSelectedDateFilter"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="wrap_content"
+        android:text="Tüm Etkinlikler" android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="?android:attr/textColorPrimary"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"/>
+        <Button
+            android:id="@+id/buttonShowEventDatesList"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tarih Listesi"
+            style="?android:attr/buttonBarButtonStyle"/>
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewEtkinlikler"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/date_filter_layout"
+        android:layout_above="@+id/alt_menu_layout"
+        android:padding="8dp"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        tools:listitem="@layout/item_etkinlik"
+        android:contentDescription="Kaydedilmiş etkinliklerinizin listesi" />
+    <LinearLayout
+        android:id="@+id/alt_menu_layout"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_alignParentBottom="true"
+        android:orientation="horizontal"
+        android:background="#3F51B5"> <Button
+        android:id="@+id/button1"
+        android:layout_width="0dp"
+        android:backgroundTint="#77aa81 "
+
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:text="Ruh Hali Analizi" />
+        <Button
+            android:id="@+id/button2"
+            android:layout_width="0dp"
+            android:backgroundTint="#77aa81 "
+
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="Gelişim Rehberi" />
+        <Button
+            android:id="@+id/button3"
+            android:layout_width="0dp"
+            android:backgroundTint="#77aa81 "
+
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="Rüya Analizi" />
+        <Button
+            android:id="@+id/button4"
+            android:layout_width="0dp"
+            android:backgroundTint="#77aa81 "
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="Ana Sayfa" />
+    </LinearLayout>
+
+</RelativeLayout>

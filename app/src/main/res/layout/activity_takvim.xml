@@ -1,0 +1,139 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <ImageView
+        android:id="@+id/background_image"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/fotograf2"
+        android:scaleType="centerCrop" android:contentDescription="@null" /> <RelativeLayout
+    android:id="@+id/header"
+    android:layout_width="match_parent"
+    android:layout_height="80dp"
+    android:background="#3F51B5" android:padding="16dp"
+    android:layout_alignParentTop="true">
+
+    <TextView
+        android:id="@+id/date_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="01/01/2025"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:layout_alignParentStart="true"
+        android:layout_marginTop="2dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp" />
+
+    <TextView
+        android:id="@+id/time_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="00:00:00"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:layout_below="@id/date_text"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="16dp"/>
+
+    <TextView
+        android:id="@+id/app_name_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Uygulama Adı"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:layout_centerInParent="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="16dp"/>
+
+    <ImageView
+        android:id="@+id/profile_image"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:clickable="true"
+        android:src="@drawable/baseline_account_circle_24"
+        android:contentDescription="Profil Resmi" />
+</RelativeLayout>
+
+    <LinearLayout
+        android:id="@+id/footer_layout"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_alignParentBottom="true"
+        android:orientation="horizontal"
+        android:background="#3F51B5"> <Button
+        android:id="@+id/button1"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:backgroundTint="#77aa81 "
+
+        android:text="Ruh Hali Analizi" />
+
+        <Button
+            android:id="@+id/button2"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:backgroundTint="#77aa81 "
+
+            android:text="Gelişim Rehberi" />
+
+        <Button
+            android:id="@+id/button3"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:backgroundTint="#77aa81 "
+
+            android:text="Rüya Analizi" />
+
+        <Button
+            android:id="@+id/button4"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:backgroundTint="#77aa81 "
+
+            android:text="Etkinlik Analizi" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/calendar_container"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_below="@id/header"
+        android:layout_above="@id/footer_layout">
+
+        <com.applandeo.materialcalendarview.CalendarView
+            android:id="@+id/calendar_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            app:headerColor="#E3F2FD"
+            app:headerLabelColor="#0D47A1"
+
+
+        app:abbreviationsBarColor="#BBDEFB"
+        app:abbreviationsLabelsColor="#1565C0"
+
+        app:pagesColor="#FFFFFF"
+        app:daysLabelsColor="#0D47A1"
+        app:anotherMonthsDaysLabelsColor="#90A4AE"
+        app:disabledDaysLabelsColor="#CFD8DC"
+        app:highlightedDaysLabelsColor="#0288D1"
+
+        app:selectionColor="#1976D2"
+        app:selectionLabelColor="#FFFFFF"
+        app:todayLabelColor="#01579B"
+        />
+    </FrameLayout>
+
+</RelativeLayout>

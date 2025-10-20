@@ -1,0 +1,327 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/activity_ruhhali">
+
+    <RelativeLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:background="#3F51B5"
+        android:padding="16dp">
+        <TextView
+            android:id="@+id/date_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="01/01/2025"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:layout_alignParentStart="true"
+            android:layout_marginTop="2dp"
+            android:layout_marginStart="10dp" />
+        <TextView
+            android:id="@+id/time_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="00:00:00"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:layout_below="@id/date_text"
+            android:layout_alignParentStart="true"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="4dp"/>
+        <TextView
+            android:id="@+id/app_name_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MyDailyApp"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:layout_centerInParent="true"
+            android:layout_alignParentTop="true"
+            android:layout_marginTop="16dp"/>
+        <ImageView
+            android:id="@+id/profile_image"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:clickable="true"
+            android:src="@drawable/baseline_account_circle_24"
+            android:contentDescription="Profil Resmi" />
+    </RelativeLayout>
+
+    <ScrollView
+        android:id="@+id/content_scroll_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/header"
+        android:layout_above="@+id/bottom_menu"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            >
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#77aa81"
+                android:orientation="vertical"
+                android:paddingTop="24dp"
+                android:paddingBottom="24dp">
+
+                <TextView
+                    android:id="@+id/anksiyete_test"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Anksiyete Testi"
+                    android:textSize="24sp"
+                    android:textColor="@android:color/black"
+                    android:textStyle="bold"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginBottom="8dp"/>
+
+                <TextView
+                    android:id="@+id/anksiyete_test_aciklama"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Anksiyete testi, semptomlarının şiddetini ölçmek için hazırlanmış bilimsel bir materyaldir. Tanı koyma amacı taşımamaktadır."
+                    android:textSize="16sp"
+                    android:textColor="@android:color/black"
+                    android:layout_marginBottom="20dp"/>
+
+                <Button
+                    android:id="@+id/anksiyete_test_basla"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Başla"
+                    android:backgroundTint="#FBC02D"
+
+                    android:textSize="18sp"
+                    android:layout_gravity="center_horizontal"
+                    android:onClick="startTest1"/>
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                 />
+            <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+                android:background="#90CAF9"
+
+                android:paddingTop="24dp"
+            android:paddingBottom="24dp">
+
+            <TextView
+                android:id="@+id/okb_test"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OKB Testi"
+                android:textSize="24sp"
+                android:textColor="@android:color/black"
+                android:textStyle="bold"
+                android:layout_gravity="center_horizontal" android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/okb_test_aciklama"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Obsesif Kompülsif Bozukluk; kişinin zihninde tekrar eden rahatsız edici düşünceler ve bu düşünceleri gidermek için yapılan davranışlardan oluşur. Maudsley Obsesif Kompülsif Soru Listesi, belirtilerin şiddetini değerlendirmeye yardımcı bilimsel bir ölçektir. Tanı koymaz, farkındalık sağlamayı amaçlar. "
+                android:textSize="16sp"
+                android:textColor="@android:color/black"
+                android:layout_marginBottom="20dp"/>
+
+            <Button
+                android:id="@+id/okb_test_basla"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Başla"
+                android:backgroundTint="#FBC02D"
+
+                android:textSize="18sp"
+                android:layout_gravity="center_horizontal"
+                android:onClick="startTest2"/>
+        </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+               />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#77aa81"
+                android:paddingTop="24dp"
+                android:paddingBottom="24dp">
+
+                <TextView
+                    android:id="@+id/duygusal_yeme_test"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Duygusal Yeme Testi"
+                    android:textSize="24sp"
+                    android:textColor="@android:color/black"
+                    android:textStyle="bold"
+                    android:layout_gravity="center_horizontal" android:layout_marginBottom="8dp"/>
+
+                <TextView
+                    android:id="@+id/duygusal_yeme_aciklama"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Duygusal yeme davranışı, stres ve kaygı gibi psikolojik durumlarla ilişkili olabilir ve günlük yaşamı olumsuz etkileyebilir. 30 maddelik bu ölçek, belirtilerin şiddetini değerlendirmek için hazırlanmıştır."
+                    android:textSize="16sp"
+                    android:textColor="@android:color/black"
+                    android:layout_marginBottom="20dp"/>
+
+                <Button
+                    android:id="@+id/duygusal_yeme_basla"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Başla"
+                    android:backgroundTint="#FBC02D"
+
+                android:textSize="18sp"
+                    android:layout_gravity="center_horizontal"
+                    android:onClick="startTest3"/>
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                 />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#90CAF9"
+
+                android:paddingTop="24dp"
+                android:paddingBottom="24dp">
+
+                <TextView
+                    android:id="@+id/sosyal_fobi_test"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sosyal Fobi Testi"
+                    android:textSize="24sp"
+                    android:textColor="@android:color/black"
+                    android:textStyle="bold"
+                    android:layout_gravity="center_horizontal" android:layout_marginBottom="8dp"/>
+
+                <TextView
+                    android:id="@+id/sosyal_fobi_aciklama"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Liebowitz Sosyal Kaygı Ölçeği, sosyal fobi belirtilerinin şiddetini ölçmek için geliştirilmiştir. Sosyal ortamlarda yaşanan kaygı ve huzursuzluk, günlük yaşamı olumsuz etkileyebilir. Çözerken bilgilendirme ve yönergeleri okuyunuz."
+                    android:textSize="16sp"
+                    android:textColor="@android:color/black"
+                    android:layout_marginBottom="20dp"/>
+
+                <Button
+                    android:id="@+id/sosyal_fobi_basla"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Başla"
+                    android:backgroundTint="#FBC02D"
+
+                    android:textSize="18sp"
+                    android:layout_gravity="center_horizontal"
+                    android:onClick="startTest4"/>
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                 />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingTop="24dp"
+                android:background="#77aa81"
+                android:paddingBottom="24dp">
+
+                <TextView
+                    android:id="@+id/ozguven_test"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Özgüven Testi"
+                    android:textSize="24sp"
+                    android:textColor="@android:color/black"
+                    android:textStyle="bold"
+                    android:layout_gravity="center_horizontal" android:layout_marginBottom="8dp"/>
+
+                <TextView
+                    android:id="@+id/ozguven_test_aciklama"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Özgüven testi,bireylerin kendilerine ve yeteneklerine duydukları güven düzeyini değerlendirmek amacıyla hazırlanmıştır. "
+                    android:textSize="16sp"
+                    android:textColor="@android:color/black"
+                    android:layout_marginBottom="20dp"/>
+
+                <Button
+                    android:id="@+id/ozguven_test_basla"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Başla"
+                    android:backgroundTint="#FBC02D"
+
+                    android:textSize="18sp"
+                    android:layout_gravity="center_horizontal"
+                    android:onClick="startTest5"/>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:id="@+id/bottom_menu"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_alignParentBottom="true"
+        android:orientation="horizontal"
+        android:background="#3F51B5">
+        <Button
+            android:id="@+id/button1"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:backgroundTint="#77aa81 "
+
+            android:text="Ana Sayfa" />
+        <Button
+            android:id="@+id/button2"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:backgroundTint="#77aa81 "
+
+            android:text="Gelişim Rehberi" />
+        <Button
+            android:id="@+id/button3"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:backgroundTint="#77aa81 "
+
+            android:text="Rüya Analizi" />
+        <Button
+            android:id="@+id/button4"
+            android:layout_width="0dp"
+            android:backgroundTint="#77aa81 "
+
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="Etkinlik Analizi" />
+    </LinearLayout>
+
+</RelativeLayout>
